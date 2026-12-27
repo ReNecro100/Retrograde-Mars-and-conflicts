@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="29acde19-e0e6-4557-9466-9eb98dbaaa5a" name="Changes" comment="refactor: retrograde DataFrame analysis">
+    <list default="true" id="29acde19-e0e6-4557-9466-9eb98dbaaa5a" name="Changes" comment="refactor: all conflicts vs conflics on retrograde">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/main.ipynb" afterDir="false" />
     </list>
@@ -78,7 +78,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798288692422</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="refactor: all conflicts vs conflics on retrograde">
+      <option name="closed" value="true" />
+      <created>1798381905128</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1798381905128</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -96,6 +104,7 @@
     <MESSAGE value="build: initial commit" />
     <MESSAGE value="refactor: retrograde DataFrame" />
     <MESSAGE value="refactor: retrograde DataFrame analysis" />
-    <option name="LAST_COMMIT_MESSAGE" value="refactor: retrograde DataFrame analysis" />
+    <MESSAGE value="refactor: all conflicts vs conflics on retrograde" />
+    <option name="LAST_COMMIT_MESSAGE" value="refactor: all conflicts vs conflics on retrograde" />
   </component>
 </project>
