@@ -4,8 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="29acde19-e0e6-4557-9466-9eb98dbaaa5a" name="Changes" comment="docs: write new hypothesis to README.md">
+    <list default="true" id="29acde19-e0e6-4557-9466-9eb98dbaaa5a" name="Changes" comment="chore: moved conflicts table to repository">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/main_chart.png" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/main.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/main.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -43,14 +45,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "D:/Programming/PyCharm 2025.1.1.1/PROJECTS/Retrograde Mars and conflicts/data"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\Programming\PyCharm 2025.1.1.1\PROJECTS\Retrograde Mars and conflicts\data" />
+    </key>
+  </component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="pip install pyephem" />
+      <command value="pip install ephem" />
+    </option>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -138,7 +152,23 @@
       <option name="project" value="LOCAL" />
       <updated>1798490184308</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="docs: formatted jupiter notebook">
+      <option name="closed" value="true" />
+      <created>1798612163605</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1798612163605</updated>
+    </task>
+    <task id="LOCAL-00011" summary="chore: moved conflicts table to repository">
+      <option name="closed" value="true" />
+      <created>1798612263589</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1798612263589</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -162,6 +192,8 @@
     <MESSAGE value="refactor: graphs to show retrogrades and conflicts" />
     <MESSAGE value="fix: fix main chart" />
     <MESSAGE value="docs: write new hypothesis to README.md" />
-    <option name="LAST_COMMIT_MESSAGE" value="docs: write new hypothesis to README.md" />
+    <MESSAGE value="docs: formatted jupiter notebook" />
+    <MESSAGE value="chore: moved conflicts table to repository" />
+    <option name="LAST_COMMIT_MESSAGE" value="chore: moved conflicts table to repository" />
   </component>
 </project>
